@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://t.me/AutoPostxProbot"><img src="https://img.shields.io/badge/OPEN%20THE%20BOT-@AutoPostxProbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Open AutoPost Pro" /></a>
-  <a href="https://t.me/btcmoonx"><img src="https://img.shields.io/badge/JOIN%20FIRST-@btcmoonx-181717?style=for-the-badge&logo=telegram&logoColor=white" alt="Join the channel" /></a>
+  <a href="https://t.me/DexterBotsHub"><img src="https://img.shields.io/badge/JOIN%20FIRST-@DexterBotsHub-181717?style=for-the-badge&logo=telegram&logoColor=white" alt="Join the channel" /></a>
 </p>
 
 ---
@@ -41,7 +41,7 @@ Prefer tapping over typing? Open AutoPost Pro's mini app right inside Telegram:
 
 ## 🚀 How to use
 
-1. Join the channel: [@btcmoonx](https://t.me/btcmoonx) *(required — leaving locks the bot, rejoining unlocks it, your data is kept)*
+1. Join the channel: [@DexterBotsHub](https://t.me/DexterBotsHub) *(required — leaving locks the bot, rejoining unlocks it, your data is kept)*
 2. Open [@AutoPostxProbot](https://t.me/AutoPostxProbot) and send `/start` — new users instantly get **3 days of Premium free**
 3. Connect your Telegram account with the secure login (phone + code)
 4. Pick your groups, write your post, set the time — done, it posts itself
